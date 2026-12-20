@@ -3,7 +3,7 @@
 ## AI Undergrad & Developer
 
 - 🌍 I'm based in **Hyderabad, India** (B.Tech AI @ **IIT Hyderabad**)
-- 🖥️ Check out my Codeforces profile: [JA_KuroSaki](https://codeforces.com/profile/JA_KuroSaki)
+- 🖥️ Check out my Codewars profile: [ItsJAplayz](https://www.codewars.com/users/ItsJAplayz)
 - ✉️ You can contact me at `rockstarjyothir@gmail.com`
 - 🧠 I'm learning **Backend Systems, Generative AI & DSA** (in Python, C and Java)
 - 🤝 I'm open to collaborating on **AI/ML, Backend & CLI/Modding Projects**
