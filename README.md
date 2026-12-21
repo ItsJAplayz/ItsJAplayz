@@ -29,7 +29,7 @@
   <a href="https://github.com/ItsJAplayz" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" />
   </a>
-  <a href="https://www.codewars.com/" target="_blank" rel="noreferrer">
+  <a href="https://www.codewars.com/users/ItsJAplayz" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" height="32" alt="Codewars" />
   </a>
   <a href="https://leetcode.com/" target="_blank" rel="noreferrer">
